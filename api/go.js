@@ -22,7 +22,7 @@ export default async function handler(req, res) {
     }
   }
 
-  const target = SITE + '?utm_source=email&utm_medium=cold&utm_campaign=hvac-outreach' + (id ? '&utm_content=lead' + id : '');
+  const target = SITE;
   res.setHeader('Cache-Control', 'no-store');
   res.redirect(302, target);
 }
